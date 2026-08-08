@@ -1,0 +1,1 @@
+This folder stores model output tif, png metrics files 
